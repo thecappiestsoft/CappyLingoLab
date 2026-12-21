@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>KapiLingoLab – odkryj język kapibar</title>
+  <meta name="description" content="KapiLingoLab – gra edukacyjna bez jednego słowa: słuchaj gwizdów kapibar, odkryj gramatykę ich języka i wymyśl własne pismo. Każda klasa dostaje inny język. Za darmo, bez konta. © 2026 CappySoft.pl">
+  <meta name="theme-color" content="#e9cd9c">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <main id="game" class="game">
+    <section class="stage" id="stageBox">
+      <canvas id="stage"></canvas>
+      <div id="top" class="top"></div>
+      <div id="cards" class="cards"></div>
+      <div id="title" class="title"></div>
+      <div id="go" class="go"></div>
+    </section>
+    <section id="beach" class="beach">
+      <div id="tools" class="tools"></div>
+      <div id="shelf" class="shelf"></div>
+      <div id="wave" class="wave" aria-hidden="true"></div>
+    </section>
+  </main>
+  <main id="teacher" class="teacher" hidden></main>
+  <footer class="foot">© 2026 <a href="https://cappysoft.pl" target="_blank" rel="noopener">CappySoft.pl</a></footer>
+  <dialog id="sand" class="sand"></dialog>
+  <div id="live" class="sr" role="status" aria-live="polite"></div>
+
+  <script src="js/lang.js"></script>
+  <script src="js/quest.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/teacher.js"></script>
+  <script>KL.start();</script>
+</body>
+</html>
