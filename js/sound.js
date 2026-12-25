@@ -1,4 +1,4 @@
-/* KapiLingoLab – gwizdy, pomruki i kliknięcia tworzone w locie (Web Audio), bez plików dźwiękowych. */
+/* CappyLingoLab – gwizdy, pomruki i kliknięcia tworzone w locie (Web Audio), bez plików dźwiękowych. */
 (function (root) {
 'use strict';
 const KL = root.KL, S = KL.snd = { on: true };

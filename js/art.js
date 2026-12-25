@@ -1,4 +1,4 @@
-/* KapiLingoLab – wycinanki z papieru: kapibary, kaczka, przedmioty, łąki i muszle. Scena jest czystą funkcją czasu. */
+/* CappyLingoLab – wycinanki z papieru: kapibary, kaczka, przedmioty, łąki i muszle. Scena jest czystą funkcją czasu. */
 (function (root) {
 'use strict';
 const KL = root.KL, A = KL.art = {}, TAU = Math.PI * 2;

@@ -1,4 +1,4 @@
-/* KapiLingoLab – generator języków: dźwięki, słowa, gramatyka, układanie i rozumienie zdań. Działa też bez przeglądarki. */
+/* CappyLingoLab – generator języków: dźwięki, słowa, gramatyka, układanie i rozumienie zdań. Działa też bez przeglądarki. */
 (function (root) {
 'use strict';
 const KL = root.KL = root.KL || {};

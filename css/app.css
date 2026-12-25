@@ -1,4 +1,4 @@
-/* KapiLingoLab – papierowa łąka nad piaszczystym brzegiem */
+/* CappyLingoLab – papierowa łąka nad piaszczystym brzegiem */
 :root{--sand:#ecd3a4;--sand2:#dfbf87;--wet:#c79f66;--ink:#33231a;--clay:#b8492f;--leaf:#2f7a78;--paper:#fffaf0;--sun:#ffce47;--r:18px}
 *{box-sizing:border-box}html,body{height:100%;margin:0}
 body{overflow:hidden;display:flex;flex-direction:column;background:var(--sand);color:var(--ink);font:500 16px/1.5 "Trebuchet MS","Segoe UI",system-ui,sans-serif;-webkit-tap-highlight-color:transparent}

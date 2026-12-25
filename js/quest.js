@@ -1,4 +1,4 @@
-/* KapiLingoLab – sześć łąk: co kapibary pokazują, o co proszą i które obrazki są mylące. Bez DOM. */
+/* CappyLingoLab – sześć łąk: co kapibary pokazują, o co proszą i które obrazki są mylące. Bez DOM. */
 (function (root) {
 'use strict';
 const KL = root.KL, M = KL.mean, N = KL.np, pick = KL.pick, shuffle = KL.shuffle;

@@ -1,4 +1,4 @@
-/* KapiLingoLab – panel nauczyciela: jedyne miejsce z tekstem. Numer języka, klucz gramatyki, link dla klasy i pytania do rozmowy. */
+/* CappyLingoLab – panel nauczyciela: jedyne miejsce z tekstem. Numer języka, klucz gramatyki, link dla klasy i pytania do rozmowy. */
 (function () {
 'use strict';
 const KL = window.KL, { h, L, peb, G } = KL, $ = id => document.getElementById(id);

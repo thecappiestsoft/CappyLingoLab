@@ -1,10 +1,10 @@
-# 🐚 KapiLingoLab
+# 🐚 CappyLingoLab
 
-🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [KapiLingoLab na CappySoft.pl](https://cappysoft.pl/2026/12/22/kapilingolab/)
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyLingoLab na CappySoft.pl](https://cappysoft.pl/2026/12/22/kapilingolab/)
 
 **Gra bez jednego słowa, w której odkrywasz język kapibar.** Słuchasz gwizdów, pomruków i kliknięć, patrzysz, co się dzieje na łące, i odkrywasz, jak ten język działa. Potem w nim mówisz, a na końcu wymyślasz dla niego pismo. Gra edukacyjna od 10 lat. Działa w przeglądarce, bez instalacji, konta i internetu.
 
-👉 **Uruchom:** [app.cappysoft.pl/KapiLingoLab](https://app.cappysoft.pl/KapiLingoLab/) albo otwórz `index.html` lub jednoplikową wersję `dist/KapiLingoLab.html`.
+👉 **Uruchom:** [app.cappysoft.pl/CappyLingoLab](https://app.cappysoft.pl/CappyLingoLab/) albo otwórz `index.html` lub jednoplikową wersję `dist/CappyLingoLab.html`.
 
 ## Jak się gra
 
