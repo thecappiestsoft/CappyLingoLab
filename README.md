@@ -56,3 +56,7 @@ Adres `#j=148` otwiera język numer 148, `&l=4` zaczyna od czwartej łąki, a `&
 [MIT](LICENSE). W tworzeniu gry pomagała sztuczna inteligencja.
 
 © 2026 [CappySoft.pl](https://cappysoft.pl)
+
+## Dostępność
+
+Stan dostępności (WCAG 2.2 AA) opisuje [DOSTEPNOSC.md](DOSTEPNOSC.md).
