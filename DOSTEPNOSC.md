@@ -13,12 +13,12 @@ Błędy WCAG w axe przed i po poprawkach: 0 → 0. Liczone łącznie na 20 ekran
 - [x] Język strony zmienia się razem z PL/EN (3.1.1)
 - [x] Klawisz Tab na ekranie startowym przechodzi przez 6 elementów i wraca na początek. Każdy ma nazwę (2.1.1, 2.1.2, 4.1.2)
 - [x] Czytnik ekranu słyszy, co jest na obrazkach i co odgrywają kapibary, na przykład „brązowa kapibara pcha melon” (1.1.1). Wygląd gry się nie zmienia
+- [x] Klawiatura na dalszych ekranach: skrypt przeszedł klawiszem Tab 3 ekrany. Nigdzie się nie zaciął, a każdy element ma nazwę (2.1.1, 2.1.2, 4.1.2)
 
 ## Do zrobienia
 
 - [ ] Test z NVDA i ręczny test klawiaturą.
-- [ ] Okna i komunikaty: test klawiatury ich nie objął.
-- [ ] Klawiatura na dalszych ekranach: skrypt sprawdził tylko ekran startowy.
+- [ ] Okna: na sprawdzonych ekranach skrypt żadnego nie otworzył, więc zamykania klawiszem Esc nie potwierdził.
 
 ## Zgłaszanie problemów
 
