@@ -55,7 +55,7 @@ Adres `#j=148` otwiera język numer 148, `&l=4` zaczyna od czwartej łąki, a `&
 
 Gotowe wersje, które działają bez internetu i przeglądarki, są w [wydaniach](https://github.com/thecappiestsoft/CappyLingoLab/releases/latest). Nie mają płatnego podpisu, więc przy pierwszym uruchomieniu system pokaże ostrzeżenie.
 
-Buduje je GitHub Actions z folderu [`desktop/`](desktop): podnieś wersję w `desktop/package.json`, scal zmianę i dodaj tag z tym samym numerem, np. `v1.0.1`. Paczki trafią do szkicu wydania.
+Buduje je GitHub Actions z folderu [`desktop/`](desktop). Aby wydać nową wersję, podnieś numer `version` w `desktop/package.json` na gałęzi `main`: paczki, tag i wydanie powstaną same.
 
 ## Licencja
 
