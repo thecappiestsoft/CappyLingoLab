@@ -51,6 +51,12 @@ node tools/bundle.js
 
 Adres `#j=148` otwiera język numer 148, `&l=4` zaczyna od czwartej łąki, a `&g=01200` ustawia gramatykę ręcznie. Postęp i pismo zostają w pamięci przeglądarki, nic nie trafia na serwer.
 
+## Program na Windows, macOS i Linux
+
+Gotowe wersje, które działają bez internetu i przeglądarki, są w [wydaniach](https://github.com/thecappiestsoft/CappyLingoLab/releases/latest). Nie mają płatnego podpisu, więc przy pierwszym uruchomieniu system pokaże ostrzeżenie.
+
+Buduje je GitHub Actions z folderu [`desktop/`](desktop): podnieś wersję w `desktop/package.json`, scal zmianę i dodaj tag z tym samym numerem, np. `v1.0.1`. Paczki trafią do szkicu wydania.
+
 ## Licencja
 
 [MIT](LICENSE). W tworzeniu gry pomagała sztuczna inteligencja.
