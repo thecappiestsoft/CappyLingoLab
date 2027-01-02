@@ -4,10 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>CappyLingoLab – odkryj język kapibar</title>
+<link rel="canonical" href="https://app.cappysoft.pl/CappyLingoLab/">
+<style>.cs-o{display:inline-block;margin-left:.75em;padding:4px 0;color:inherit;text-decoration:underline}html[lang|=en] .cs-o>[lang=pl],html:not([lang|=en]) .cs-o>[lang=en]{display:none}</style>
 <meta name="cappy-a11y" content="v1">
   <meta name="description" content="CappyLingoLab – gra edukacyjna bez jednego słowa: słuchaj gwizdów kapibar, odkryj gramatykę ich języka i wymyśl własne pismo. Każda klasa dostaje inny język. Za darmo, bez konta. © 2026 CappySoft.pl">
   <meta name="theme-color" content="#e9cd9c">
-  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTUiIGZpbGw9IiMyZjdhNzgiLz48cGF0aCBkPSJNMzIgOUM1MiA5IDYwIDI5IDU3IDQzQzU1IDUyIDQ1IDU3IDM5IDU3TDI1IDU3QzE5IDU3IDkgNTIgNyA0M0M0IDI5IDEyIDkgMzIgOXoiIGZpbGw9IiNmNmQ5YmYiLz48cGF0aCBkPSJNMjUgNTdDMjAgNDAgMTQgMjggMTEgMjVNMzkgNTdDNDQgNDAgNTAgMjggNTMgMjVNMzAgNTdDMjggMzYgMjUgMjIgMjQgMTRNMzQgNTdDMzYgMzYgMzkgMjIgNDAgMTQiIHN0cm9rZT0iI2UwYWQ4NiIgc3Ryb2tlLXdpZHRoPSIyLjQiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xNCAzNWM0LTEyIDgtMTIgMTEgMHM3IDEyIDEwIDAgNy0xMCA5LTJoNiIgc3Ryb2tlPSIjOGEzYzI4IiBzdHJva2Utd2lkdGg9IjQuNiIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9zdmc+DQo=" type="image/svg+xml">
+  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTUiIGZpbGw9IiMyZjdhNzgiLz48cGF0aCBkPSJNMzIgOUM1MiA5IDYwIDI5IDU3IDQzQzU1IDUyIDQ1IDU3IDM5IDU3TDI1IDU3QzE5IDU3IDkgNTIgNyA0M0M0IDI5IDEyIDkgMzIgOXoiIGZpbGw9IiNmNmQ5YmYiLz48cGF0aCBkPSJNMjUgNTdDMjAgNDAgMTQgMjggMTEgMjVNMzkgNTdDNDQgNDAgNTAgMjggNTMgMjVNMzAgNTdDMjggMzYgMjUgMjIgMjQgMTRNMzQgNTdDMzYgMzYgMzkgMjIgNDAgMTQiIHN0cm9rZT0iI2UwYWQ4NiIgc3Ryb2tlLXdpZHRoPSIyLjQiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xNCAzNWM0LTEyIDgtMTIgMTEgMHM3IDEyIDEwIDAgNy0xMCA5LTJoNiIgc3Ryb2tlPSIjOGEzYzI4IiBzdHJva2Utd2lkdGg9IjQuNiIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9zdmc+Cg==" type="image/svg+xml">
   <style>
 /* CappyLingoLab – papierowa łąka nad piaszczystym brzegiem */
 :root{--sand:#ecd3a4;--sand2:#dfbf87;--wet:#c79f66;--ink:#33231a;--clay:#b8492f;--leaf:#2f7a78;--paper:#fffaf0;--sun:#ffce47;--r:18px}
@@ -93,7 +95,7 @@ th { position: relative; }
     </section>
   </main>
   <main id="teacher" class="teacher" hidden></main>
-  <footer class="foot">© 2026 <a href="https://cappysoft.pl" target="_blank" rel="noopener">CappySoft.pl</a></footer>
+  <footer class="foot">© 2026 <a href="https://cappysoft.pl" target="_blank" rel="noopener">CappySoft.pl</a> <a class="cs-o" href="https://cappysoft.pl/2026/12/22/cappylingolab/" target="_blank" rel="noopener"><span lang="pl">O aplikacji na CappySoft.pl</span><span lang="en">About this app on CappySoft.pl</span></a></footer>
   <dialog id="sand" class="sand"></dialog>
   <div id="live" class="sr" role="status" aria-live="polite"></div>
 
